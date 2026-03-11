@@ -1,0 +1,31 @@
+//
+//  ContentView.swift
+//  Calculator
+//
+//  Created by Débora Cristina Silva Ferreira on 10/03/26.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    @StateObject private var viewModel = CounterViewModel()
+    
+    var body: some View {
+        VStack(spacing: 20) {
+            Text("\(viewModel.count)")
+                .font(.largeTitle)
+            
+            Button("Incrementar") {
+                viewModel.increment()
+            }
+            
+            Button("Resetar") {
+                viewModel.reset()
+            }
+        }
+        .padding()
+    }
+}
+#Preview {
+    ContentView()
+}
