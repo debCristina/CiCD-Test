@@ -10,7 +10,7 @@ import Testing
 
 struct CounterAppTests {
     
-    @Test
+    @Test("Teste de incremento")
     func incrementAddsOne() {
         let vm = CounterViewModel()
         
